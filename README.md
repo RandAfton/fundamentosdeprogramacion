@@ -1,25 +1,21 @@
 
 # Fundamentos de Programación
 
-**Estudiante:** Randy
+Portafolio de tareas de la materia.
 
-## Descripción
-Este repositorio contiene las tareas y actividades realizadas durante la materia de Fundamentos de Programación.
+## Tareas
 
-## Bitácora de clase
+| # | Tarea | Fecha | Carpeta |
+|---|---|---|---|
+| 1 | Crocode: Chat endpoint with no limits (LLM10) | 2026-11-11 | [tarea01](./tarea01/) |
+| 2 | Command Line Typing Heroes: resultados (20 / 60) | 2026-11-12 | [tarea02](./tarea02/) |
+| 3 | Shell Quest: 100 / 100 retos de línea de comandos | 2026-11-12 | [tarea03](./tarea03/) |
+| 4 | HackerRank: insignia de lenguaje C (5 estrellas) | 2026-11-12 | [tarea04](./tarea04/) |
+| 5 | Command Line Typing Heroes, lenguaje C (35 / 60) | 2026-11-12 | [tarea05](./tarea05/) |
+| 6 | Jueguito: TAMBOR, duelo de salón (Unreal Engine, C++) | 2026-11-16 | [tarea06](./tarea06/) |
+| 7 | ASCII Art: Noche en el mar (C) | 2026-11-16 | [tarea07](./tarea07/) |
+| 8 | HackerTyper (C) | 2026-11-16 | [tarea08](./tarea08/) |
 
-### 26 de octubre de 2026
+## Organización
 
-**Tema:** Uso de Markdown y GitHub.
-
-**Actividades:**
-- Revisar la guía de Markdown.
-- Aprender a editar el archivo README.md.
-- Practicar el uso de títulos, listas y enlaces.
-
-**Aprendizajes:**
-Markdown permite dar formato a los documentos de manera sencilla. GitHub permite guardar y organizar los archivos de mis proyectos y tareas.
-
-## Recursos
-- [Guía rápida de Markdown](https://www.markdownguide.org/cheat-sheet/)
-- [GitHub](https://github.com/)
+Cada tarea va en su propia carpeta, por ejemplo `tarea01`, `tarea02`, etc.
